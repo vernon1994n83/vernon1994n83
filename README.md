@@ -1,16 +1,18 @@
-## Hi there 👋
+# Howdy 🤠
 
-<!--
-**vernon1994n83/vernon1994n83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **vernon1994n83**, a full-stack tinkerer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 Reach me through GitHub
+- 🛠️ Build small, ship often
+- 📚 Reading the source is the best documentation
+- ⚡ Fun fact: I write code while drinking coffee
+
+## Tech
+
+`Terraform` `Haskell` `Emacs` `Protobuf` `tmux`
+
+---
+
+_Yes js frameworks please._
